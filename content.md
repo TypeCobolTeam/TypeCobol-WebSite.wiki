@@ -6,12 +6,14 @@
 - *.md
 
 All *.md files here will be converted with selected template (folder community or docs) to HTML files accessible with relative path.
+
 example: a file located @ content/community/mycategory/mypage.md will be converted to {url}/mycategory/mypage.html
 
 Refer to [creating/modifying a page](Create-Modify-a-page) if you need help with page creation/modification
 - navigation.yml
 
 Sidebar navigation configuration file
+
 Refer to [configuring navigation.yml](Configure-Sidebar---navigation.yml)
 
 ## :arrow_forward: content/home

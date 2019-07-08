@@ -1,1 +1,3 @@
-Welcome to the typecobolteam.github.io wiki!
+Welcome to the wiki of our website.
+
+See sidebar for navigation.

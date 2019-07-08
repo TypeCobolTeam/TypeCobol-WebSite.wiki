@@ -12,7 +12,7 @@ Refer to [creating/modifying a page](Create-Modify-a-page) if you need help with
 - navigation.yml
 
 Sidebar navigation configuration file
-Refer to [configuring navigation.yml](Configure Sidebar - navigation.yml)
+Refer to [configuring navigation.yml](Configure-Sidebar---navigation.yml)
 
 ## :arrow_forward: content/home
 **Snippets for homepage**

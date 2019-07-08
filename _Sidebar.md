@@ -1,3 +1,2 @@
-**File Structure**
-- [content/](content)
-- [src/](src)
+**Modifying/Adding Content**
+- [File Structure](content)

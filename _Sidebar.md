@@ -1,5 +1,5 @@
 **Modifying/Adding Content**
-- [File Structure](FileStructure)
+- [**See before: File Structure**](FileStructure)
 - [`navbar.yml` configuration](NavbarYML)
 - [`blog.yml` configuration](BlogYML)
 - [Add a blog post](CreateTranslateBlogPost)

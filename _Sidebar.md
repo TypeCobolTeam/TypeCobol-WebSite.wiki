@@ -5,3 +5,8 @@
 - [Add a blog post](CreateTranslateBlogPost)
 - [Create/Modify a Page](CreateModifyPage)
 - [`navigation.yml` configuration](NavigationYML)
+
+**CLI Documentation**
+- [**Install NodeJS**](https://nodejs.org/)
+- [**Install Dependencies**](CLIInstallDeps)
+- [**npm scripts**](CLIScripts)

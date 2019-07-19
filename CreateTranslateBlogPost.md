@@ -7,6 +7,10 @@ Cases:
 * [Translating a blog post](#translating)
 * [Creating a blog post](#creating)
 
+
+<br /><br /><br /><br />
+
+
 <a name="translating"></a>
 
 ## Translating a blog post:
@@ -70,6 +74,9 @@ short: >
 Este es mi primer post en mi nuevo blog falso! ¡Que interesante!
 ![Random Picture](https://picsum.photos/500)
 ```
+
+<br /><br /><br /><br />
+
 
 <a name="creating"></a>
 

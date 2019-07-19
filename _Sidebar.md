@@ -10,3 +10,5 @@
 - [**Install NodeJS**](https://nodejs.org/)
 - [**Install Dependencies**](CLIInstallDeps)
 - [**npm scripts**](CLIScripts)
+
+[**VSCode Usage**](VSCode)

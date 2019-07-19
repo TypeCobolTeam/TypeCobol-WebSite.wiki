@@ -12,11 +12,11 @@ This the folder where content are being stored. All contents in this folder are 
 * :page_facing_up: `languages.yml`
 YML File with an array containg language describing objects.
 Type: 
-```yaml
-- tag: en  # Char[2]: Two chars ISO Code of language (this languages folder has to be same name)
-  name: English # String: Beautiful name of language
-  completed:  1 # Completion Stage (1(bad) to 3(good))
-```
+    ```yaml
+    - tag: en  # Char[2]: Two chars ISO Code of language (this languages folder has to be same name)
+      name: English # String: Beautiful name of language
+      completed:  1 # Completion Stage (1(bad) to 3(good))
+    ```
 * :file_folder: `{isoCode: Char[2]}/` as `language` <br />This is the folder containg all pages and configuration **per language as `isoCode: Char[2]`**
 	* :page_facing_up: `language/navbar.yml`
 		<br />YML File with an array containg **navigation items' objects**.

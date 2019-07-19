@@ -20,19 +20,16 @@ Type:
   completed:  1 # Completion Stage (1(bad) to 3(good))
 ```
 * :file_folder: `{isoCode: Char[2]}/` as `language/`
-	This is the folder containg all pages and configuration **per language as `isoCode: Char[2]`**
-		* :page_facing_up: `language/navbar.yml`
-
-		YML File with an array containg **navigation items' objects**.
-		See [`navbar.yml` configration](NavbarYML) for documentation about this file
-		* :page_facing_up: `language/blog.yml`
-
-		YML File with an object containg **translations for blog pages**.
-		See [`blog.yml` configration](BlogYML) for documentation about this file
-		* :page_facing_up: `language/blog.yml`
-
-		YML File with an object containg **translations for blog pages**.
-		See [`blog.yml` configration](BlogYML) for documentation about this file
+This is the folder containg all pages and configuration **per language as `isoCode: Char[2]`**
+	* :page_facing_up: `language/navbar.yml`
+		* YML File with an array containg **navigation items' objects**.
+			See [`navbar.yml` configration](NavbarYML) for documentation about this file
+	* :page_facing_up: `language/blog.yml`
+		* YML File with an object containg **translations for blog pages**.
+			See [`blog.yml` configration](BlogYML) for documentation about this file
+	* :page_facing_up: `language/blog.yml`
+		* YML File with an object containg **translations for blog pages**.
+			See [`blog.yml` configration](BlogYML) for documentation about this file
 
 ### :page_facing_up:`404.md`
 "404 Not Found" page

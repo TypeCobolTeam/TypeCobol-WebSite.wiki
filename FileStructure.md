@@ -13,7 +13,7 @@ This the folder where content are being stored. All contents in this folder are 
 YML File with an array containg language describing objects.
 Type: 
     ```yaml
-    - tag: en  # Char[2]: Two chars ISO Code of language (this languages folder has to be same name)
+    - tag: en  # Char[2]: ISO Code (should equals folder name)
       name: English # String: Beautiful name of language
       completed:  1 # Completion Stage (1(bad) to 3(good))
     ```

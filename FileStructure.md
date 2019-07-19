@@ -26,7 +26,7 @@ This the folder where content are being stored. All contents in this folder are 
 		<br />See [`blog.yml` configuration](BlogYML) for documentation about this file
 	* :file_folder: `language/blog/`
 		<br />File folder where blog posts are stored.
-		<br />See [add a blog post](CreatingBlogPost) for documentation about how to create a blog post
+		<br />See [add a blog post](CreateTranslateBlogPost) for documentation about how to create a blog post
 	* :file_folder: `language/community/`
 		<br />File folder where community pages are stored.
         * :page_facing_up: `language/community/{**/**/}page.md`

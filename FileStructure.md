@@ -1,17 +1,16 @@
-
 # File Structure
 # Remember, all files are made in content folder. In this wiki, we will only refer to content folder.
 
-## :arrow_forward: `assets`
+### :file_folder: `assets`
 This is the folder, where datas like images, ico, txt files must be stored.
 **You have to respect subfolders correctly to classify correctly assets.**
 
 :warning: This is not a static files, just a folder made for reference. If you don't import files here in your markdown/page, they would never be compiled.
 All assets here are optimized.
 
-## :arrow_forward: `i18n`
+### :file_folder: `i18n`
 This the folder where content are being stored. All contents in this folder are being disposed as translations.
-### :arrow_forward: `i18n/languages.yml`
+* :page_facing_up: `languages.yml`
 YML File with an array containg language describing objects.
 Type: 
 ```yaml
@@ -19,14 +18,21 @@ Type:
   name: English # String: Beautiful name of language
   completed:  1 # Completion Stage (1(bad) to 3(good))
 ```
-### :arrow_forward: `i18n/{isoCode: Char[2]}`
-From now, we use `language` as alias for `i18n/{isoCode: Char[2]}` folder.
-#### :arrow_forward: `language/`
+* :file_folder: `{isoCode: Char[2]}/` as `language/`
+	This is the folder containg all pages and configuration **per language as `isoCode: Char[2]`**
+		* :page_facing_up: `language/navbar.yml`
+		YML File with an array containg **navigation items' objects**.
+		See [`navbar.yml` configration](NavbarYML) for documentation about this file
+		* :page_facing_up: `language/blog.yml`
+		YML File with an object containg **translations for blog pages**.
+		See [`blog.yml` configration](BlogYML) for documentation about this file
+		* :page_facing_up: `language/blog.yml`
+		YML File with an object containg **translations for blog pages**.
+		See [`blog.yml` configration](BlogYML) for documentation about this file
+
+### :page_facing_up:`404.md`
+"404 Not Found" page
 
 
-## :arrow_forward: `404.md`
-**"404 Not Found" page**
-
-
-## :arrow_forward: `mdTemplate.md`
-**Disabled sample model page to copy/paste**
+### :page_facing_up:`mdTemplate.md`
+Disabled sample model page to copy/paste

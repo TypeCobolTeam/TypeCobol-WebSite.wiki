@@ -31,7 +31,7 @@ Everything here will parsed to HTML.
 
 __Important notes :__
 - Every line in code block should begin with 7 consecutive spaces to be correctly syntax colored
-- Markdown uses '_' (underscore) character to delimit italic parts. To display the character, you have to escape it with '\' (backslash)
+- Markdown uses '_' (underscore) character to delimit italic parts. To display the character, you have to escape it with '\\' (backslash)
 
 ## Finally
 ```yaml
